@@ -3,10 +3,10 @@ A list of overwatch heroes served through an endless scroll
 
 ## Technologies
 - Frontend
-`React` (16.8.4), `Twitter Bootstrap (4.3.1)`
+`React (16.8.4)`, `Twitter Bootstrap (4.3.1)`
 
 - Backend
-`Ruby on Rails` ( Ruby:` 2.6.0`, Rails: `6.0.0` )
+`Ruby on Rails` ( `Ruby: 2.6.0`, `Rails: 6.0.0` )
 
 ## Pre requisite
 1. Ruby - `2.6.0` ( Choose `rvm` or `rbenv` )
